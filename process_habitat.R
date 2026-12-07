@@ -45,7 +45,7 @@ grid_sf_out_river_coords=st_coordinates(grid_sf_out[shoreline_f,])
 
 grid_yrs=data.frame(X=grid_sf_out_river_coords[,1]/1000,
                     Y=grid_sf_out_river_coords[,2]/1000,
-                    year=rep(years,each=nrow(grid_sf_out_river_coords)))
+                    year=rep(unique(data$year),each=nrow(grid_sf_out_river_coords)))
 
 grid_yrs$year_fac=as.factor(grid_yrs$year)
 
